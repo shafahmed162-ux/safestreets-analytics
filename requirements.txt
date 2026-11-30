@@ -25,12 +25,15 @@ pillow==13.0.0
 plotly==7.1.0
 pluggy==1.7.0
 protobuf==7.36.2
+psycopg==3.3.9
+psycopg-binary==3.3.9
 pyarrow==26.0.1
 pydeck==0.9.3
 Pygments==2.21.0
 pyparsing==3.3.3
 pytest==9.2.0
 python-dateutil==4.0.0
+python-dotenv==1.2.4
 python-multipart==0.0.34
 referencing==0.37.0
 requests==2.34.2
